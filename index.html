@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=no">
+    <title>E-commerce Perfumerie - Venta de perfumes</title>
+    <!-- Css BS -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- main css -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- css aminate -->
+    <link rel="stylesheet" href="./css/animate.css">
+    <!-- favicon -->
+    <link rel="shortcut icon" href="./img/logo_favicom.png" type="image/x-icon">
+</head>
+<body>
+    <!-- marquee -->
+    <div class="marquee">
+        🚀 Hot Sale -- 50% off en todos los productos
+    </div>
+    <!-- start nav -->
+    <nav class="navbar navbar-expand-lg menu wow slideInLeft" data-wow-duration="2s" data-wow-delay="1s">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="./img/logo_perfumerie.png" alt="logo de perfumerie">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <!-- <span class="navbar-toggler-icon"></span> -->
+                <!-- mi btn hamburger -->
+                 <img src="./img/icons/list.svg" alt="Es un boton hamburguesa">
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Novedades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Quienes somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-outline-secondary" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">
+                             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart-fill" viewBox="0 0 16 16">
+                            <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+                            </svg>
+                        </button> 
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- end nav -->
+    <!-- start header -->
+    <header>
+        <img src="./img/headers/header_perfumerie_1.jpg" alt="portada de inicio con el perfume oceano profundo">
+    </header>
+    <!-- start main content  -->
+    <main>
+        <!-- start main products -->
+        <div class="filters">
+                <div class="filters-search">
+                    <input type="search" placeholder="Buscar">
+                    <button>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+                        <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                    </svg>
+                    </button>
+                </div><!-- end search -->
+                <div>
+                    <span>Ordenar por:</span>
+                    <select name="" id="">
+                        <option value="">Ordenar...</option>
+                        <option value="">Menor precio</option>
+                        <option value="">Mayor precio</option>
+                        <option value="">Alfabeticamente</option>
+                    </select>
+                </div><!-- end order -->                
+        </div><!-- end filter -->
+        <section class="products">
+            <h1 class="fs-1 text-start w-100 mt-0">Productos destacados</h1>
+            <!-- card I -->
+            <figure class="wow slideInLeft">
+                <img src="./img/Perfumes/front-view-fragrance-bottle-transparent-white-floor.jpg" alt="perfume brisa de medianoche">
+                <figcaption class="fs-5 fw-bold text-start ps-3">Brisa de Medianoche 100ml</figcaption>
+                <p class="text-start">Una fragancia misteriosa y seductora, perfecta para la noche. Evoca la calma de un jardín oscuro bajo la luz de la luna. <br><strong>Notas: Pera, pimienta rosa, nardo, peonía, pachulí, vainilla negra.</strong></p>
+                <div class="d-flex ps-3 ps-3">
+                    <div class="stepper">
+                        <button>-</button>
+                        <input type="numer" value="1">
+                        <button>+</button>
+                    </div>
+                    <!-- los botones disparan acciones -->
+                    <button class="btn-main">+ Agregar al carrito</button>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi   bi-heart" viewBox="0 0 16 16">
+                <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                </svg>                
+            </figure>
+            <!-- end card I -->
+            <!-- card II -->
+            <figure class="wow slideInLeft">
+                <img src="./img/Perfumes/front-view-transparent-bottle-fragrance-isolated-white-wall.jpg" alt="perfume alma de bosque">
+                <figcaption class="fs-5 fw-bold text-start ps-3">Alma de Bosque 100ml</figcaption>
+                <p class="text-start">Un perfume amaderado y terroso que te conecta con la naturaleza. Es ideal para quienes aprecian la tranquilidad y la fuerza. <br><strong>Notas: Salvia, bergamota, cedro, ciprés, vetiver, musgo de roble.</strong></p>
+                <div class="d-flex ps-3">
+                    <div class="stepper">
+                        <button>-</button>
+                        <input type="numer" value="1">
+                        <button>+</button>
+                    </div>
+                    <!-- los botones disparan acciones -->
+                    <button class="btn-main">+ Agregar al carrito</button>
+                </div>
+                <!-- like -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi   bi-heart" viewBox="0 0 16 16">
+                <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                </svg>
+            </figure>
+            <!-- end card II -->
+            <!-- card III -->
+            <figure class="wow slideInRight">
+                <img src="./img/Perfumes/front-view-purple-silver-bottle-designed-beautiful-isolated-white-desk.jpg" alt="perfume jardin secreto">
+                <figcaption class="fs-5 fw-bold text-start ps-3">Jardín Secreto 100ml</figcaption>
+                <p class="text-start">Una fragancia floral y delicada, como un jardín escondido lleno de flores exóticas. Ideal para personas que aman la naturaleza <br><strong>Notas: Lichi, fresia,magnolia, rosa, almizcle blanco, cedro.</strong></p>
+                <div class="d-flex ps-3">
+                    <div class="stepper">
+                        <button>-</button>
+                        <input type="numer" value="1">
+                        <button>+</button>
+                    </div>
+                    <!-- los botones disparan acciones -->
+                    <button class="btn-main">+ Agregar al carrito</button>
+                </div>
+                <!-- like -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi   bi-heart" viewBox="0 0 16 16">
+                <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                </svg>
+            </figure>
+            <!-- end card III -->
+            <figure class="wow slideInLeft">
+                <img src="./img/Perfumes/front-view-orange-perfume-inside-glass-isolated-white-floor.jpg" alt="perfume amanecer citrico">
+                <figcaption class="fs-5 fw-bold text-start ps-3">Amanecer Cítrico 100ml</figcaption>
+                <p class="text-start">Este perfume captura la frescura de una mañana de verano. Es ideal para una persona enérgica y optimista. <br> <strong>Notas: Limón, bergamota, mandarina, flor de azahar, jazmín; ámbar, sándalo.</strong></p>
+                <div class="d-flex ps-3">
+                    <div class="stepper">
+                        <button>-</button>
+                        <input type="numer" value="1">
+                        <button>+</button>
+                    </div>
+                    <!-- los botones disparan acciones -->
+                    <button class="btn-main">+ Agregar al carrito</button>
+                </div>
+                <!-- like -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi   bi-heart" viewBox="0 0 16 16">
+                <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                </svg>
+            </figure>
+            <figure class="wow slideInLeft">
+                <img src="./img/Perfumes/front-view-perfume-bottle-clear-glass-with-cover.jpg" alt="perfume elixir de vainilla y canela">
+                <figcaption class="fs-5 fw-bold text-start ps-3">Elixir de Vainilla y Canela 100ml</figcaption>
+                <p class="text-start">Este perfume es cálido, dulce y reconfortante. Es como un abrazo en un día frío. Sus notas iniciales le dan un toque especiado y cítrico.<br> <strong>Notas: Mandarina, canela, vainilla, haba tonka, miel, sándalo.</strong></p>
+                <div class="d-flex ps-3">
+                    <div class="stepper">
+                        <button>-</button>
+                        <input type="numer" value="1">
+                        <button>+</button>
+                    </div>
+                    <!-- los botones disparan acciones -->
+                    <button class="btn-main">+ Agregar al carrito</button>
+                </div>
+                <!-- like -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi   bi-heart" viewBox="0 0 16 16">
+                <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                </svg>
+            </figure>
+            <figure class="wow slideInRight">
+                <img src="./img/Perfumes/front-view-light-bottle-with-golden-cap-isolated-white-floor.jpg" alt="perfume fuego y tierra">
+                <figcaption class="fs-5 fw-bold text-start ps-3">Fuego y Tierra 100ml</figcaption>
+                <p class="text-start">Una combinación audaz y poderosa. Este perfume mezcla notas especiadas con la calidez de la tierra. <br> <strong>Notas: Jengibre, cardamomo, pimienta negra, canela, incienso, ámbar.</strong></p>
+                <div class="d-flex ps-3">
+                    <div class="stepper">
+                        <button>-</button>
+                        <input type="numer" value="1">
+                        <button>+</button>
+                    </div>
+                    <!-- los botones disparan acciones -->
+                    <button class="btn-main">+ Agregar al carrito</button>
+                </div>
+                <!-- like -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi   bi-heart" viewBox="0 0 16 16">
+                <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                </svg>
+            </figure>
+            <figure class="wow slideInLeft">
+                <img src="./img/Perfumes/front-close-up-view-bottle-perfume-transparent-bronze-isolated-white-floor.jpg" alt="perfume susurro de piel">
+                <figcaption class="fs-5 fw-bold text-start ps-3">Susurro de Piel 100ml</figcaption>
+                <p class="text-start">Una fragancia sutil y sensual que se funde con la piel, creando un aroma único en cada persona, que lo hace inigualable. <br> <strong>Notas: Almizcle blanco, bergamota, raíz de lirio, jazmín, vainilla, ámbar.</strong></p>
+                <div class="d-flex ps-3">
+                    <div class="stepper">
+                        <button>-</button>
+                        <input type="numer" value="1">
+                        <button>+</button>
+                    </div>
+                    <!-- los botones disparan acciones -->
+                    <button class="btn-main">+ Agregar al carrito</button>
+                </div>
+                <!-- like -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi   bi-heart" viewBox="0 0 16 16">
+                <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                </svg>
+            </figure>
+            <figure class="wow slideInRight">
+                <img src="./img/Perfumes/front-view-silver-bottle-designed-isolated-white-wall.jpg" alt="perfume oceano profundo">
+                <figcaption class="fs-5 fw-bold text-start ps-3">Océano Profundo 100ml</figcaption>
+                <p class="text-start">Este perfume evoca la frescura del mar y la inmensidad del océano. Es limpio y refrescante, ideal para el verano. <br> <strong>Notas: Sal marina, pomelo, algas, jazmín, cedro, ámbar gris.</p></strong>
+                <div class="d-flex ps-3">
+                    <div class="stepper">
+                        <button>-</button>
+                        <input type="numer" value="1">
+                        <button>+</button>
+                    </div>
+                    <!-- los botones disparan acciones -->
+                    <button class="btn-main">+ Agregar al carrito</button>
+                </div>
+                <!-- like -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi   bi-heart" viewBox="0 0 16 16">
+                <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+                </svg>
+            </figure>
+        </section>
+        <!-- end main products -->
+    </main>
+    <!-- end main content -->
+    <footer>
+        <div>
+            <a href="https://facebook.com" target="_blank">
+                <img src="./img/icons/icon-facebook.svg" alt="seguinos en facebook">
+            </a>
+            <a href="https://instagram.com" target="_blank">
+                <img src="./img/icons/icon-instagram.svg" alt="seguinos en instagram">
+            </a>
+            <a href="#" target="_blank">
+                <img src="./img/icons/tiktok.svg" alt="seguinos en tik tok">
+            </a>
+        </div>
+        <!-- end icons -->
+        <div>
+            <ul>
+                <li>
+                    <a href="#">Perfumes Hombres</a>
+                </li>
+                <li>
+                    <a href="#">Perfumes Mujeres</a>
+                </li>
+                <li>
+                    <a href="#">Perfumes Unisex</a>
+                </li>
+            </ul>
+        </div>
+        <!-- end links -->
+        <div>
+            <ul>
+                <li>
+                    <a href="#">Terminos y condiciones</a>
+                </li>
+                <li>
+                    <a href="#">Privacidad</a>
+                </li>
+                <li>
+                    <a href="#">Preguntas frecuentes</a>
+                </li>
+            </ul>
+        </div>
+        <!-- end link -->
+
+        
+    </footer>
+    <!-- burbuja de whatsapp -->
+    <a href="https://wa.me/54111234567" class="wa" target="_blank">
+        <img src="./img/whatsapp.svg" alt="">
+    </a>
+    <!-- offcanvas -->
+    <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+        <div class="offcanvas-header">
+            <h3 class="fs-3 mt-0" id="offcanvasWithBothOptionsLabel">
+                Tu carrito
+            </h3>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <section class="offcanvas-body">
+            <!-- item 1 -->
+            <div class="card mb-3">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="./img/Perfumes/front-view-fragrance-bottle-transparent-white-floor.jpg" class="img-fluid rounded-start" alt="...">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h4 class="card-title fs-5">Brisa de Medianoche</h4>
+                            <p class="card-text fs-6">$20.000</p>
+                            <p class="card-text mt-0">
+                                <small class="text-body-secondary">Cantidad: 1</small>
+                            </p>
+                            <button class="btn btn-outline-danger">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-trash3" viewBox="0 0 16 16">
+                                <path d="M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5.03a.5.5 0 0 1 .47-.53Zm5.058 0a.5.5 0 0 1 .47.53l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .528-.47M8 4.5a.5.5 0 0 1 .5.5v8.5a.5.5 0 0 1-1 0V5a.5.5 0 0 1 .5-.5"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end item 1 -->
+             <!-- item 1 -->
+            <div class="card mb-3">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="./img/Perfumes/front-view-orange-perfume-inside-glass-isolated-white-floor.jpg" class="img-fluid rounded-start" alt="...">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h4 class="card-title fs-5">Amanecer Cítrico</h4>
+                            <p class="card-text fs-6">$15.000</p>
+                            <p class="card-text mt-0">
+                                <small class="text-body-secondary">Cantidad: 1</small>
+                            </p>
+                            <button class="btn btn-outline-danger">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-trash3" viewBox="0 0 16 16">
+                                <path d="M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5.03a.5.5 0 0 1 .47-.53Zm5.058 0a.5.5 0 0 1 .47.53l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .528-.47M8 4.5a.5.5 0 0 1 .5.5v8.5a.5.5 0 0 1-1 0V5a.5.5 0 0 1 .5-.5"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end item 2 -->
+            <!-- item 1 -->
+            <div class="card mb-3">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="./img/Perfumes/front-view-transparent-bottle-fragrance-isolated-white-wall.jpg" class="img-fluid rounded-start" alt="...">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h4 class="card-title fs-5">Alma de Bosque</h4>
+                            <p class="card-text fs-6">$35.000</p>
+                            <p class="card-text mt-0">
+                                <small class="text-body-secondary">Cantidad: 1</small>
+                            </p>
+                            <button class="btn btn-outline-danger">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-trash3" viewBox="0 0 16 16">
+                                <path d="M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5.03a.5.5 0 0 1 .47-.53Zm5.058 0a.5.5 0 0 1 .47.53l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .528-.47M8 4.5a.5.5 0 0 1 .5.5v8.5a.5.5 0 0 1-1 0V5a.5.5 0 0 1 .5-.5"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end item 3 -->
+             <!-- item 1 -->
+            <div class="card mb-3">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="./img/Perfumes/front-view-silver-bottle-designed-isolated-white-wall.jpg" class="img-fluid rounded-start" alt="...">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h4 class="card-title fs-5">Jardín Secreto</h4>
+                            <p class="card-text fs-6">$25.000</p>
+                            <p class="card-text mt-0">
+                                <small class="text-body-secondary">Cantidad: 1</small>
+                            </p>
+                            <button class="btn btn-outline-danger">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-trash3" viewBox="0 0 16 16">
+                                <path d="M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5.03a.5.5 0 0 1 .47-.53Zm5.058 0a.5.5 0 0 1 .47.53l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .528-.47M8 4.5a.5.5 0 0 1 .5.5v8.5a.5.5 0 0 1-1 0V5a.5.5 0 0 1 .5-.5"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end item 3 -->
+             <p class="fs-4">
+                Total: $95.000
+             </p>
+             <button class="btn btn-outline-secondary btn-lg">
+                Finalizar mi compra
+             </button>
+        </section><!-- end body offcanvas -->
+    </div>
+    <!-- end offcanvas -->
+    <!-- script BS -->
+    <script src="./js/bootstrap.min.js"></script>
+    <!-- script JS -->
+    <script src="./js/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+</body>
+</html>
